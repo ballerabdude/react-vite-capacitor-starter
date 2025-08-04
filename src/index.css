@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Colors */
+  --color-brand-accent: #3B82F6;
+  --color-brand-accent-light: #60A5FA;
+  --color-brand-accent-dark: #1D4ED8;
+  
+  /* Light Mode Colors */
+  --color-light-bg-primary: #FFFFFF;
+  --color-light-bg-secondary: #F8FAFC;
+  --color-light-bg-tertiary: #F1F5F9;
+  --color-light-surface: #F1F5F9;
+  --color-light-border: #E2E8F0;
+  --color-light-text-primary: #0F172A;
+  --color-light-text-secondary: #334155;
+  --color-light-text-disabled: #94A3B8;
+  
+  /* Dark Mode Colors */
+  --color-dark-bg-primary: #0F172A;
+  --color-dark-bg-secondary: #1E293B;
+  --color-dark-bg-tertiary: #334155;
+  --color-dark-surface: #334155;
+  --color-dark-border: #475569;
+  --color-dark-text-primary: #F9FAFB;
+  --color-dark-text-secondary: #CBD5E1;
+  --color-dark-text-disabled: #64748B;
+  
+  /* Status Colors */
+  --color-status-active: #10B981;
+  --color-status-processing: #F59E0B;
+  --color-status-idle: #6B7280;
+  --color-status-error: #EF4444;
+  
+  /* Interactive Colors */
+  --color-secondary-button-dark: #334155;
+  --color-secondary-button-light: #E2E8F0;
+}
+
+@layer base {
+  :root {
+    --bg-primary: var(--color-light-bg-primary);
+    --bg-secondary: var(--color-light-bg-secondary);
+    --bg-tertiary: var(--color-light-bg-tertiary);
+    --surface: var(--color-light-surface);
+    --border: var(--color-light-border);
+    --text-primary: var(--color-light-text-primary);
+    --text-secondary: var(--color-light-text-secondary);
+    --text-disabled: var(--color-light-text-disabled);
+    --button-secondary: var(--color-secondary-button-light);
+    --brand-accent: var(--color-brand-accent);
+    --brand-accent-light: var(--color-brand-accent-light);
+    --brand-accent-dark: var(--color-brand-accent-dark);
+    --status-active: var(--color-status-active);
+    --status-processing: var(--color-status-processing);
+    --status-idle: var(--color-status-idle);
+    --status-error: var(--color-status-error);
+  }
+  
+  .dark {
+    --bg-primary: var(--color-dark-bg-primary);
+    --bg-secondary: var(--color-dark-bg-secondary);
+    --bg-tertiary: var(--color-dark-bg-tertiary);
+    --surface: var(--color-dark-surface);
+    --border: var(--color-dark-border);
+    --text-primary: var(--color-dark-text-primary);
+    --text-secondary: var(--color-dark-text-secondary);
+    --text-disabled: var(--color-dark-text-disabled);
+    --button-secondary: var(--color-secondary-button-dark);
+  }
+
+  body {
+    margin: 0;
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+  }
+}
+
+/* Syntax highlighting styles for code blocks */
+@layer components {
+  .hljs {
+    display: block;
+    overflow-x: auto;
+    padding: 0.5em;
+    background: var(--bg-tertiary);
+    color: var(--text-primary);
+  }
+
+  .hljs-comment,
+  .hljs-quote {
+    color: #6b7280;
+    font-style: italic;
+  }
+
+  .hljs-keyword,
+  .hljs-selector-tag,
+  .hljs-literal,
+  .hljs-type {
+    color: #3b82f6;
+    font-weight: bold;
+  }
+
+  .hljs-string,
+  .hljs-title,
+  .hljs-name {
+    color: #10b981;
+  }
+
+  .hljs-variable,
+  .hljs-template-variable {
+    color: #ef4444;
+  }
+
+  .hljs-number {
+    color: #f59e0b;
+  }
+
+  .hljs-built_in,
+  .hljs-builtin-name,
+  .hljs-attr {
+    color: #8b5cf6;
+  }
+
+  .hljs-function,
+  .hljs-title.function {
+    color: #06b6d4;
+  }
+
+  .hljs-tag {
+    color: var(--text-secondary);
+  }
+
+  .hljs-attr {
+    color: #10b981;
+  }
+
+  .hljs-emphasis {
+    font-style: italic;
+  }
+
+  .hljs-strong {
+    font-weight: bold;
+  }
+
+  /* Dark mode adjustments */
+  .dark .hljs {
+    background: #1e293b;
+    color: #f9fafb;
+  }
+
+  .dark .hljs-comment,
+  .dark .hljs-quote {
+    color: #9ca3af;
+  }
+}
