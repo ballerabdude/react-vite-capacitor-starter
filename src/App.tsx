@@ -7,10 +7,10 @@ import DashboardPage from './components/pages/DashboardPage';
 const App: React.FC = () => {
   return (
     <Router>
-      <div className="min-h-screen bg-[var(--bg-primary)] flex flex-col">
+      <div className="min-h-screen bg-[var(--bg-primary)] flex flex-col safe-area-inset">
         <Header />
         <Navigation />
-        <main className="flex-1">
+        <main className="flex-1 px-4 sm:px-6 lg:px-8 pb-safe">
           <Routes>
             <Route path="/" element={<DashboardPage />} />
           </Routes>

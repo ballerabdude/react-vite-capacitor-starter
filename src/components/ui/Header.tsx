@@ -40,9 +40,6 @@ const Header: React.FC<HeaderProps> = ({ className = '' }) => {
               <h1 className="text-xl font-bold text-[var(--text-primary)]">
                 AI Agent Platform
               </h1>
-              <p className="text-xs text-[var(--text-disabled)]">
-                Multi-Agent Intelligence System
-              </p>
             </div>
           </div>
           
