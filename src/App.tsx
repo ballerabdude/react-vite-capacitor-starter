@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Header from './components/ui/Header';
 import Navigation from './components/ui/Navigation';
 import DashboardPage from './components/pages/DashboardPage';
+import LargeList1 from './components/pages/LargeList1';
 
 const App: React.FC = () => {
   return (
@@ -13,6 +14,7 @@ const App: React.FC = () => {
         <main className="flex-1 px-4 sm:px-6 lg:px-8 pb-safe">
           <Routes>
             <Route path="/" element={<DashboardPage />} />
+            <Route path="/large-list-1" element={<LargeList1 />} />
           </Routes>
         </main>
       </div>

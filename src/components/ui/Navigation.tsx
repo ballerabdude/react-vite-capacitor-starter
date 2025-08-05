@@ -18,10 +18,10 @@ const Navigation: React.FC = () => {
       current: location.pathname === '/'
     },
     {
-      name: 'Agents',
-      href: '/agents',
+      name: 'Large List 1',
+      href: '/large-list-1',
       icon: UserGroupIcon,
-      current: location.pathname === '/agents'
+      current: location.pathname === '/large-list-1'
     },
     {
       name: 'Tasks',
