@@ -4,6 +4,7 @@ import Header from './components/ui/Header';
 import Navigation from './components/ui/Navigation';
 import DashboardPage from './components/pages/DashboardPage';
 import LargeList1 from './components/pages/LargeList1';
+import LargeList2 from './components/pages/LargeList2';
 
 const App: React.FC = () => {
   return (
@@ -15,6 +16,7 @@ const App: React.FC = () => {
           <Routes>
             <Route path="/" element={<DashboardPage />} />
             <Route path="/large-list-1" element={<LargeList1 />} />
+            <Route path="/large-list-2" element={<LargeList2 />} />
           </Routes>
         </main>
       </div>

@@ -24,6 +24,12 @@ const Navigation: React.FC = () => {
       current: location.pathname === '/large-list-1'
     },
     {
+      name: 'Large List 2',
+      href: '/large-list-2',
+      icon: UserGroupIcon,
+      current: location.pathname === '/large-list-2'
+    },
+    {
       name: 'Tasks',
       href: '/tasks',
       icon: ClipboardDocumentListIcon,
