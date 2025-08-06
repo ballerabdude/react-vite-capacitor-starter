@@ -2,7 +2,7 @@ import React from 'react';
 
 interface ButtonProps {
   children: React.ReactNode;
-  variant?: 'primary' | 'secondary';
+  variant?: 'primary' | 'secondary' | 'destructive';
   size?: 'sm' | 'md' | 'lg';
   onClick?: () => void;
   disabled?: boolean;
@@ -21,7 +21,8 @@ const Button: React.FC<ButtonProps> = ({
   
   const variantClasses = {
     primary: 'bg-brand-accent hover:bg-brand-accent-dark text-white focus:ring-brand-accent',
-    secondary: 'bg-[var(--button-secondary)] text-[var(--text-primary)] border border-[var(--border)] hover:bg-[var(--surface)] focus:ring-[var(--border)]'
+    secondary: 'bg-[var(--button-secondary)] text-[var(--text-primary)] border border-[var(--border)] hover:bg-[var(--surface)] focus:ring-[var(--border)]',
+    destructive: 'bg-red-600 hover:bg-red-700 text-white focus:ring-red-600'
   };
 
   const sizeClasses = {
@@ -47,4 +48,5 @@ const Button: React.FC<ButtonProps> = ({
   );
 };
 
+export { Button };
 export default Button;

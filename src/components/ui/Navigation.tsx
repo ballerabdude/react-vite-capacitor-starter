@@ -4,7 +4,8 @@ import {
   UserGroupIcon, 
   ClipboardDocumentListIcon, 
   BellIcon,
-  HomeIcon
+  HomeIcon,
+  CpuChipIcon
 } from '@heroicons/react/24/outline';
 
 const Navigation: React.FC = () => {
@@ -28,6 +29,12 @@ const Navigation: React.FC = () => {
       href: '/large-list-2',
       icon: UserGroupIcon,
       current: location.pathname === '/large-list-2'
+    },
+    {
+      name: 'Plugin Demo',
+      href: '/plugin-demo',
+      icon: CpuChipIcon,
+      current: location.pathname === '/plugin-demo'
     },
     {
       name: 'Tasks',

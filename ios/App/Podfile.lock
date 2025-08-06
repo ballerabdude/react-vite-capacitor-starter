@@ -2,21 +2,27 @@ PODS:
   - Capacitor (7.4.2):
     - CapacitorCordova
   - CapacitorCordova (7.4.2)
+  - ReactViteCapacitorStarter (0.0.1):
+    - Capacitor
 
 DEPENDENCIES:
   - "Capacitor (from `../../node_modules/@capacitor/ios`)"
   - "CapacitorCordova (from `../../node_modules/@capacitor/ios`)"
+  - ReactViteCapacitorStarter (from `../../node_modules/react-vite-capacitor-starter`)
 
 EXTERNAL SOURCES:
   Capacitor:
     :path: "../../node_modules/@capacitor/ios"
   CapacitorCordova:
     :path: "../../node_modules/@capacitor/ios"
+  ReactViteCapacitorStarter:
+    :path: "../../node_modules/react-vite-capacitor-starter"
 
 SPEC CHECKSUMS:
   Capacitor: 9d9e481b79ffaeacaf7a85d6a11adec32bd33b59
   CapacitorCordova: 5e58d04631bc5094894ac106e2bf1da18a9e6151
+  ReactViteCapacitorStarter: 081167f2bb4e84a0c7a49f117cbc532862b27498
 
-PODFILE CHECKSUM: e5aad413742a07f9e736126612b43b6c058babcd
+PODFILE CHECKSUM: d4b6fd0853fd1312ba6070f51f5e55b6e91188d7
 
 COCOAPODS: 1.16.2

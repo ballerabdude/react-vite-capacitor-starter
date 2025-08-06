@@ -29,6 +29,7 @@
     "react-dom": "^19.1.0",
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.7.0",
+    "react-vite-capacitor-starter": "file:react-vite-capacitor-starter-plugin/react-vite-capacitor-starter-0.0.1.tgz",
     "react-window": "^1.8.11",
     "react-window-infinite-loader": "^1.0.10",
     "rehype-highlight": "^7.0.2",
